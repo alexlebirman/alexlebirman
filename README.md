@@ -41,4 +41,4 @@ I'm always curious about:
 
 ---
 
-*"I don't have all the answers, but I know how to ask the right questions — and I know people who do."*
+*"Leave the world a better place than the one you found it."*
